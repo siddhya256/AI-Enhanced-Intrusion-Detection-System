@@ -228,5 +228,5 @@ The AI Intrusion Detection System successfully demonstrates the application of M
 
  Source Code :
 GitHub Repository:
-https://github.com/PoojaNarke17/AI-Enhanced-Intrusion-Detection-System.git
+https://github.com/Siddhya256/AI-Enhanced-Intrusion-Detection-System.git
 
